@@ -6,3 +6,17 @@
 node_modules/
 /public/forms-media/uploads/*
 !/public/forms-media/uploads/.htaccess
+
+# Materiais de trabalho fora da distribuição
+/docs/clinicas-imagens-geradas.txt
+/docs/clinicas-pagina-fontes-e-validacao.txt
+/docs/home-services-assets-20261030.json
+/docs/home-services-mockups-v2-20261030.json
+/docs/identidade-visual-2026-10-29.md
+/docs/raizes-readiness.json
+/docs/raizes-release.json
+/docs/services-navigation-motion-2026-10-29.md
+/docs/sites-visual-refinement-2026-10-29.md
+/docs/template-preview-assets-20261030.json
+/institucional/docs/mockup-links-prompt.txt
+/institucional/docs/mockups-cases-prompts.txt
